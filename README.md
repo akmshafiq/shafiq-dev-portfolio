@@ -9,6 +9,5 @@ Open `index.html` in a browser.
 
 ## GitHub Pages
 
-Publish the repository's `main` branch from the root (`/`). The CV is stored at
-`assets/aistudio/RESUME V1.pdf` and linked with a relative URL so it works on
-GitHub Pages project URLs as well as a custom domain.
+Publish the repository's `main` branch from the root (`/`). The CV is stored at `assets/AKM_Shafiq_QA_Resume.pdf` and linked with a relative
+URL so it works on GitHub Pages project URLs as well as a custom domain.
