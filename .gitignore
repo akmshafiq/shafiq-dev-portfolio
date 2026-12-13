@@ -1,0 +1,19 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+Thumbs.db
+*.log
+.env*
+.aistudio/
+.vscode/
+
+# GitHub Pages serves the standalone index.html and assets/ directory.
+/public/
+/src/
+/metadata.json
+/package*.json
+/server.ts
+/tsconfig.json
+/vite.config.ts
